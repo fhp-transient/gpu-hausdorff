@@ -1,0 +1,8 @@
+* text=auto
+
+*.cu text
+*.cuh text
+*.cpp text
+*.h text
+*.txt text
+*.obj binary

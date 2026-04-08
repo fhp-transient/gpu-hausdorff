@@ -1,3 +1,31 @@
+# ==========================================
+# 1. Project Specific & Environment Rules
+# ==========================================
+.idea/
+.vs/
+.vscode/
+
+cmake-build-*/
+build-*/
+build/
+out/
+
+# CUDA specific files
+*.ptx
+*.cubin
+*.fatbin
+*.log
+
+# Keep 3D models, ignore compiled object files
+*.obj
+!meshes/*.obj
+
+# Local duplicate include snapshot that is not used by CMake.
+render/include/
+
+# ==========================================
+# 2. Standard C/C++ Compiled Files
+# ==========================================
 # Prerequisites
 *.d
 
@@ -5,7 +33,6 @@
 *.slo
 *.lo
 *.o
-*.obj
 
 # Precompiled Headers
 *.gch
@@ -31,6 +58,7 @@
 *.la
 *.a
 *.lib
+*.exp
 
 # Executables
 *.exe
