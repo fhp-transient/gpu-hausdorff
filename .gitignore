@@ -9,6 +9,7 @@ cmake-build-*/
 build-*/
 build/
 out/
+/artifacts/
 
 # CUDA specific files
 *.ptx

@@ -120,7 +120,9 @@ The block includes:
 |- render/src/          # OBJ loading and mesh utilities
 |- External/            # vendored third-party headers
 |- CudaBase/            # CUDA helper headers
-`- meshes/              # sample input meshes
+|- meshes/              # sample input meshes
+|- data/                # historical precomputed benchmark records
+`- scripts/             # utility scripts
 ```
 
 ## Sample Meshes
@@ -131,6 +133,18 @@ Source attribution:
 
 - `107100.obj`: https://ten-thousand-models.appspot.com/detail.html?file_id=107100
 - `107100_sf.obj`: https://wildmeshing.github.io/tetwild/ under the 10k surface mesh output set
+
+## Reproducibility and historical benchmark data
+
+See [REPLICABILITY.md](REPLICABILITY.md) for the supported platform, build steps, and the current reproducibility scope.  The historical precomputed benchmark CSV files are documented in [data/historical-benchmarks/README.md](data/historical-benchmarks/README.md).
+
+To validate and summarize those CSV files without running the CUDA solver:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\summarize_historical_results.ps1
+```
+
+The resulting report is written under `artifacts/` (which is intentionally ignored by Git).  This script parses prior experiment records only; it does not execute a new benchmark or by itself establish an exact reproduction of every number in the final paper.
 
 ## Notes
 
