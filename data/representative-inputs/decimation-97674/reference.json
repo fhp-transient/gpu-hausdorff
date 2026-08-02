@@ -1,0 +1,10 @@
+{
+  "case_name": "Thingi10K 97674 archived 50% Decimation pair",
+  "source_mesh": "data/representative-inputs/decimation-97674/97674.obj",
+  "target_mesh": "data/representative-inputs/decimation-97674/97674_decimation_50pct.obj",
+  "source_sha256": "FCEC2C78394B422CCFA5E78586A991874F3982EBA3FE7C222D2D6C3F280511EE",
+  "target_sha256": "6AAC6AA8B3017CAA0231BCCD65FF028282D0AF362CD3C835884CA81824DC6AD7",
+  "queue_memory_fraction": 0.9,
+  "normalized_tolerance": 1e-6,
+  "historical_pair_note": "The target is an archived Blender 50% Decimation output; use the bundled checksums for the exact representative inputs."
+}

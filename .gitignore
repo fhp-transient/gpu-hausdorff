@@ -20,6 +20,7 @@ out/
 # Keep 3D models, ignore compiled object files
 *.obj
 !meshes/*.obj
+!data/representative-inputs/**/*.obj
 
 # Local duplicate include snapshot that is not used by CMake.
 render/include/

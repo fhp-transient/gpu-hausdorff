@@ -25,19 +25,19 @@ The raw GPU CSV files store fields such as `TotalRuntime_ms`, `Final_Upper_HD`, 
 
 ## Representative IDs
 
-- `97674` appears in `4070/0111_comparison_dec.csv`, as an archived decimation comparison record.
+- `97674` appears in `4070/0111_comparison_dec.csv`, as an archived decimation comparison record.  Its exact archived source/target OBJ pair is included under [../representative-inputs/decimation-97674/](../representative-inputs/decimation-97674/).
 - `1087144` appears in `5090/thinking10k_gpu_tetwild_1216_5090 (3).csv`, as an archived TetWild-boundary GPU record.
 
-These IDs are retained to make the archived records auditable.  The corresponding original OBJ pairs are not included here.
+These IDs are retained to make the archived records auditable.  The `1087144` OBJ pair is not included; see [../../DATA_ACCESS.md](../../DATA_ACCESS.md) for the externally hosted source and TetWild acquisition route.
 
 ## Source inputs and licensing
 
-The project’s sample-mesh attribution points to:
+The project's sample-mesh attribution points to:
 
 - Thingi10K: https://ten-thousand-models.appspot.com/
 - TetWild 10k surface-mesh output set: https://wildmeshing.github.io/tetwild/
 
-The source assets remain subject to their original availability and licensing terms.  Before distributing any missing mesh input pair, verify the license for that specific model and transformed asset.  No source mesh has been inferred, regenerated, or downloaded by this repository update.
+The source assets remain subject to their original availability and licensing terms.  Before distributing any missing mesh input pair, verify the license for that specific model and transformed asset.  The bundled `97674` pair carries its source attribution and asset-specific notice in its own directory; no missing source mesh has been inferred, regenerated, or downloaded by this repository update.
 
 ## Use and caveats
 

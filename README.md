@@ -121,6 +121,7 @@ The block includes:
 |- External/            # vendored third-party headers
 |- CudaBase/            # CUDA helper headers
 |- meshes/              # sample input meshes
+|- data/representative-inputs/ # license-attributed reproducibility inputs
 |- data/                # historical precomputed benchmark records
 `- scripts/             # utility scripts
 ```
@@ -145,6 +146,20 @@ powershell -ExecutionPolicy Bypass -File .\scripts\summarize_historical_results.
 ```
 
 The resulting report is written under `artifacts/` (which is intentionally ignored by Git).  This script parses prior experiment records only; it does not execute a new benchmark or by itself establish an exact reproduction of every number in the final paper.
+
+## Representative reproducibility case
+
+The repository includes an archived, license-attributed input pair for Thingi10K model `97674`: the original historical OBJ and its historical 50%-decimation target.  The exact files, checksums, provenance, and source-license notice are in [data/representative-inputs/decimation-97674/](data/representative-inputs/decimation-97674/).
+
+To build the executable, run this one representative case, validate the certificate fields, and write a small results table, use the parameterless script:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\reproduce_representative_table.ps1
+```
+
+The script verifies the shipped input checksums before invoking the solver.  It writes `artifacts/representative-case/result.json` and `artifacts/representative-case/result.md`, and checks that the run did not report out-of-memory, that the normalized gap is at most `1e-6`, and that the lower bound does not exceed the upper bound.  Runtime is intentionally not compared against a fixed value because it depends on the GPU and software environment.  This command runs the CUDA solver; it was not run while adding the documentation and data files.
+
+For the full-corpus acquisition and preparation path, including the separately hosted TetWild inputs, see [DATA_ACCESS.md](DATA_ACCESS.md) and [scripts/data-preparation/README.md](scripts/data-preparation/README.md).
 
 ## Notes
 
